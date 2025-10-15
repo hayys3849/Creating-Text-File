@@ -18,7 +18,7 @@ namespace Creating_Text_File
             InitializeComponent();
         }
 
-        private static string setFileName;
+        public static string setFileName;
 
         private void button1_Click(object sender, EventArgs e)
         {
@@ -27,9 +27,8 @@ namespace Creating_Text_File
             getInput = txtInput.Text;
             setFileName = txtFileName.Text + ".txt";
 
-            string docPath =
-            Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
-            using (StreamWriter outputFile = new StreamWriter(Path.Combine(docPath)))
+            string docPath = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+            using (StreamWriter outputFile = new StreamWriter(Path.Combine(docPath, setFileName)))
             {
                 outputFile.WriteLine(getInput);
                 Console.WriteLine(getInput);
