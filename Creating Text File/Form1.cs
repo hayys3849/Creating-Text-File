@@ -22,6 +22,8 @@ namespace Creating_Text_File
 
         private void button1_Click(object sender, EventArgs e)
         {
+            FrmRegistration registration = new FrmRegistration();
+            registration.ShowDialog();
             try
             {
                 string getInput = txtInput.Text;

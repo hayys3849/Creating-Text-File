@@ -37,7 +37,7 @@
             // txtInput
             // 
             this.txtInput.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtInput.Location = new System.Drawing.Point(52, 105);
+            this.txtInput.Location = new System.Drawing.Point(52, 99);
             this.txtInput.Multiline = true;
             this.txtInput.Name = "txtInput";
             this.txtInput.Size = new System.Drawing.Size(370, 113);
